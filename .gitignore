@@ -1,0 +1,16 @@
+# Ambiente / Environment
+.env
+.venv/
+__pycache__/
+*.pyc
+
+# File generati / Generated files
+models/*.pkl
+models/*.joblib
+*.mp3
+*.wav
+agent_memory.json
+.chroma/
+
+# Keep placeholder dirs
+!.gitkeep
